@@ -11,3 +11,7 @@ Welcome to the HackAlgorithm wiki!
 3. [Jupyter Notebook](https://jupyter.org/)
 3. [Latex数学公式语法参考](https://math.meta.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference)
    也可搜寻各大博客里分享的Latex语法
+##### ![如何提交代码到组织？](https://github.com/OpenIDEA-YunanUniversity/HackAlgorithm/wiki/%E5%A6%82%E4%BD%95%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81%E5%88%B0%E7%BB%84%E7%BB%87%E7%9A%84%E4%BB%93%E5%BA%93%EF%BC%9F)
+#### 这毕竟是小量的提交，所以如果你嫌太麻烦的话，可以直接在组织的刷题项目下，在网页端提交
+     你可以在这里创建新的文件夹如果没有对应题目类型的话，否则，就到文件下在新建文件或者上传文件
+![simple](https://github.com/OpenIDEA-YunanUniversity/HackAlgorithm/tree/master/imgs)

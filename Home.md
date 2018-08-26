@@ -5,7 +5,7 @@ Welcome to the HackAlgorithm wiki!
 - 不限语言，可以选择自己擅长的语言
 - 代码需要遵循相应的规范，如有必要请附上注释
 
-1.[markdown语法参考](https://maxiang.io/)
-2.markdown编辑器大家可以选择自己喜欢的编辑器
-3.[Latex数学公式语法参考](https://math.meta.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference)
-  也可搜寻各大博客里分享的Latex语法
+1. [markdown语法参考](https://maxiang.io/)
+2. markdown编辑器大家可以选择自己喜欢的编辑器
+3. [Latex数学公式语法参考](https://math.meta.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference)
+   也可搜寻各大博客里分享的Latex语法

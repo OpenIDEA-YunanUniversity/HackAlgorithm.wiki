@@ -6,6 +6,7 @@ Welcome to the HackAlgorithm wiki!
 - 代码需要遵循相应的规范，如有必要请附上注释
 
 1. [markdown语法参考](https://maxiang.io/)
-2. markdown编辑器大家可以选择自己喜欢的编辑器
+2. markdown编辑器大家可以选择自己喜欢的编辑器,前提是不需要数学公式的情况下，如果需要设计数学公式，请直接提交Jupyter Notebook
+3. [Jupyter Notebook](https://jupyter.org/)
 3. [Latex数学公式语法参考](https://math.meta.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference)
    也可搜寻各大博客里分享的Latex语法

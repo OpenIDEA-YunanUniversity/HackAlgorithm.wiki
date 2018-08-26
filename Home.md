@@ -7,7 +7,7 @@ Welcome to the HackAlgorithm wiki!
 - 不同类型的题目请提交的对应的目录下，组织内部对这个不开放直接提交的权限，请先fork项目，自己在本地开发，提交，再做PR
 
 1. [markdown语法参考](https://maxiang.io/)
-2. markdown编辑器大家可以选择自己喜欢的编辑器,前提是不需要数学公式的情况下，如果需要设计数学公式，请直接提交Jupyter Notebook
+2. markdown编辑器大家可以选择自己喜欢的编辑器,前提是不需要数学公式的情况下，如果需要设计数学公式，请直接提交Jupyter Notebook 编写的ipynb格式
 3. [Jupyter Notebook](https://jupyter.org/)
 3. [Latex数学公式语法参考](https://math.meta.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference)
    也可搜寻各大博客里分享的Latex语法
